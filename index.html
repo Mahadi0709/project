@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bangladesh Tourist Guide</title>
+    <meta name="description" content="Explore the beauty of Bangladesh. Find tourist places, hotels, travel tips, weather, maps and trip planner.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="loader">
+    <div class="spinner"></div>
+    <h2>Bangladesh Tourist Guide</h2>
+</div>
+
+<header id="header">
+    <nav class="navbar">
+        <div class="logo">
+            <h2>🇧🇩 Tourist Guide</h2>
+        </div>
+
+        <ul class="nav-menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#places">Places</a></li>
+            <li><a href="#trip-planner">Trip Planner</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-icons">
+            <i class="fas fa-search" id="searchOpen"></i>
+            <i class="fas fa-moon" id="darkMode" title="Toggle theme"></i>
+            <i class="fas fa-bars" id="menuBtn"></i>
+        </div>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="overlay"></div>
+    <div class="hero-content">
+        <h1>Discover the Beauty of Bangladesh</h1>
+        <p>বাংলাদেশের সমুদ্র, পাহাড়, ঝর্ণা, বন, ঐতিহাসিক স্থান এবং প্রাকৃতিক সৌন্দর্য অন্বেষণ করুন।</p>
+        <div class="search-box">
+            <input type="text" placeholder="Search Destination...">
+            <button><i class="fas fa-search"></i> Search</button>
+        </div>
+        <a href="#places" class="btn">Explore Now</a>
+    </div>
+</section>
+
+<section class="features">
+    <div class="feature"><i class="fas fa-map-marked-alt"></i><h3>49+</h3><p>Tourist Places</p></div>
+    <div class="feature"><i class="fas fa-hotel"></i><h3>99+</h3><p>Hotels</p></div>
+    <div class="feature"><i class="fas fa-route"></i><h3>25+</h3><p>District Guide</p></div>
+    <div class="feature"><i class="fas fa-users"></i><h3>5K+</h3><p>Happy Travelers</p></div>
+    <div class="feature"><i class="fas fa-camera"></i><h3>24/7</h3><p>Photo Spots</p></div>
+    <div class="feature"><i class="fas fa-shield-alt"></i><h3>Safe</h3><p>Travel Tips</p></div>
+    <div class="feature"><i class="fas fa-utensils"></i><h3>Food</h3><p>Local Cuisine</p></div>
+    <div class="feature"><i class="fas fa-bus"></i><h3>Easy</h3><p>Transport Guide</p></div>
+</section>
+
+<section class="popular" id="places">
+    <h2 class="section-title">🔥 Popular Destinations</h2>
+    <p class="section-subtitle">বাংলাদেশের সবচেয়ে জনপ্রিয় ভ্রমণ স্থানগুলো এক নজরে দেখুন।</p>
+    <div class="card-container">
+        <a class="card-link" href="place-details.html?place=coxsbazar">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=60" alt="Cox's Bazar">
+                <div class="card-content">
+                    <h3>Cox's Bazar</h3>
+                    <p>পৃথিবীর দীর্ঘতম প্রাকৃতিক সমুদ্র সৈকত। সূর্যাস্ত, নীল ঢেউ এবং সমুদ্রতীরের অসাধারণ পরিবেশ পর্যটকদের আকর্ষণ করে।</p>
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+        </a>
+        <a class="card-link" href="place-details.html?place=sajek">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1200&q=60" alt="Sajek Valley">
+                <div class="card-content">
+                    <h3>Sajek Valley</h3>
+                    <p>মেঘের রাজ্য হিসেবে পরিচিত সাজেক ভ্যালি পাহাড়, সবুজ বন এবং অসাধারণ দৃশ্যের জন্য বিখ্যাত।</p>
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+        </a>
+        <a class="card-link" href="place-details.html?place=sundarbans">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1200&q=60" alt="Sundarbans">
+                <div class="card-content">
+                    <h3>Sundarbans</h3>
+                    <p>বিশ্বের বৃহত্তম ম্যানগ্রোভ বন, রয়েল বেঙ্গল টাইগার, কাঁকড়া, হরিণ এবং নৌ-ভ্রমণের জন্য বিখ্যাত।</p>
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+        </a>
+        <a class="card-link" href="place-details.html?place=sylhet">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=60" alt="Sylhet">
+                <div class="card-content">
+                    <h3>Sylhet</h3>
+                    <p>চা বাগান, পাহাড়, ঝর্ণা এবং শান্ত সবুজ প্রকৃতির জন্য সিলেট ভ্রমণপ্রেমীদের অন্যতম পছন্দ।</p>
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                </div>
+            </a>
+        </div>
+        <a class="card-link" href="place-details.html?place=rangamati">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1519817650390-64a93db51149?auto=format&fit=crop&w=1200&q=60" alt="Rangamati">
+                <div class="card-content">
+                    <h3>Rangamati</h3>
+                    <p>কাপ্তাই লেক, পাহাড়ি দৃশ্য এবং নৌ-ভ্রমণের জন্য রাঙামাটি একটি অসাধারণ গন্তব্য।</p>
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+        </a>
+        <a class="card-link" href="place-details.html?place=bandarban">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=60" alt="Bandarban">
+                <div class="card-content">
+                    <h3>Bandarban</h3>
+                    <p>নীলগিরি, নীলাচল, ঝর্ণা এবং পাহাড়ি সংস্কৃতির জন্য বান্দরবান সবার প্রিয়।</p>
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                </div>
+            </a>
+        </div>
+        <a class="card-link" href="place-details.html?place=saintmartin">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1200&q=60" alt="Saint Martin">
+                <div class="card-content">
+                    <h3>Saint Martin</h3>
+                    <p>বাংলাদেশের একমাত্র প্রবাল দ্বীপ, যেখানে সাদা বালু আর নীল সমুদ্রের অপূর্ব মিলন ঘটে।</p>
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+        </a>
+    </div>
+</section>
+
+<section class="trip-section" id="trip-planner">
+    <div class="container">
+        <h2 class="section-title">🗺 Trip Planner</h2>
+        <p class="section-subtitle">আপনার ভ্রমণ আরও সহজ করতে একটি ছোট পরিকল্পনা এখানে যোগ করা হয়েছে।</p>
+        <div class="card-container">
+            <div class="card"><div class="card-content"><h3>Choose Destination</h3><p>আপনার পছন্দের বিভাগ বা দর্শনীয় স্থান নির্বাচন করুন।</p></div></div>
+            <div class="card"><div class="card-content"><h3>Set Budget</h3><p>যাতায়াত, থাকা, খাবার এবং টিকিটের খরচ আগে থেকেই হিসাব করুন।</p></div></div>
+            <div class="card"><div class="card-content"><h3>Plan Duration</h3><p>একদিন, দুইদিন বা দীর্ঘ ভ্রমণের সময়সূচি ঠিক করুন।</p></div></div>
+        </div>
+    </div>
+</section>
+
+<section class="gallery-preview" id="gallery">
+    <div class="container">
+        <h2 class="section-title">📸 Gallery Preview</h2>
+        <p class="section-subtitle">বাংলাদেশের সুন্দর কিছু মুহূর্ত দেখুন।</p>
+        <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=60" alt="Gallery 1">
+            <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=900&q=60" alt="Gallery 2">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=60" alt="Gallery 3">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=60" alt="Gallery 4">
+            <img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=900&q=60" alt="Gallery 5">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=60" alt="Gallery 6">
+        </div>
+    </div>
+</section>
+
+<section class="reviews" id="blog">
+    <div class="container">
+        <h2 class="section-title">⭐ Visitor Reviews</h2>
+        <div class="review-grid">
+            <div class="review-card">
+                <div class="avatar"><i class="fas fa-user-circle"></i></div>
+                <h3>Md.Mahadi Hasan </h3>
+                <span>⭐⭐⭐⭐⭐</span>
+                <p>"এই ওয়েবসাইটটি ব্যবহার করে আমার ভ্রমণ পরিকল্পনা অনেক সহজ হয়েছে। প্রয়োজনীয় তথ্যগুলো এক জায়গায় পাওয়া সত্যিই দারুণ।"</p>
+            </div>
+            <div class="review-card">
+                <div class="avatar"><i class="fas fa-user-circle"></i></div>
+                <h3> Samay Raina </h3>
+                <span>⭐⭐⭐⭐⭐</span>
+                <p>"Cox's Bazar ভ্রমণের আগে হোটেল আর জায়গার তথ্য পেয়ে খুব উপকার হয়েছে। সাইটটি বেশ পরিষ্কার ও নির্ভরযোগ্য।"</p>
+            </div>
+            <div class="review-card">
+                <div class="avatar"><i class="fas fa-user-circle"></i></div>
+                <h3>Odry Amin</h3>
+                <span>⭐⭐⭐⭐½</span>
+                <p>"Sajek Valley এবং Bandarban নিয়ে সুন্দর গাইড আছে। ফ্লুইড ডিজাইন আর দ্রুত লোড হওয়া পছন্দ হয়েছে।"</p>
+            </div>
+            <div class="review-card">
+                <div class="avatar"><i class="fas fa-user-circle"></i></div>
+                <h3>Jobayeat Tamim</h3>
+                <span>⭐⭐⭐⭐½</span>
+                <p>"ট্রিপ প্ল্যানার আর ডেস্টিনেশন ডিটেইলস খুবই সহায়ক। নতুন ভ্রমণকারীদের জন্য এটা দারুণ একটি রিসোর্স।"</p>
+            </div>
+            <div class="review-card">
+                <div class="avatar"><i class="fas fa-user-circle"></i></div>
+                <h3> Oranasha Rahman</h3>
+                <span>⭐⭐⭐⭐</span>
+                <p>"ডিজাইনটি আধুনিক, responsive এবং ব্যবহার করতে সহজ। ছবি ও তথ্যের ভারসাম্য খুব ভালো লেগেছে।"</p>
+            </div>
+            <div class="review-card">
+                <div class="avatar"><i class="fas fa-user-circle"></i></div>
+                <h3>Sunjida</h3>
+                <span>⭐⭐⭐⭐</span>
+                <p>"বাংলাদেশের দর্শনীয় স্থানগুলো সুন্দরভাবে সাজানো আছে। বিশেষ করে gallery preview অংশটি চোখে পড়ে।"</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <div class="container">
+        <h2 class="section-title">ℹ About</h2>
+        <p class="section-subtitle">বাংলাদেশ ভ্রমণের জন্য একটি সহজ, সুন্দর এবং তথ্যসমৃদ্ধ গাইড।</p>
+        <div class="card-container">
+            <div class="card">
+                <div class="card-content">
+                    <h3>Purpose of This Website</h3>
+                    <p>বাংলাদেশের ভ্রমণপ্রেমীদের জন্য একটি নির্ভরযোগ্য, সহজ এবং সুন্দর অনলাইন গাইড তৈরি করাই আমাদের মূল উদ্দেশ্য। এখানে ভ্রমণকারীরা দেশজুড়ে জনপ্রিয় স্থান, প্রয়োজনীয় তথ্য এবং পরিকল্পনার সহায়তা এক জায়গায় পান।</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h3>Why People Should Use It</h3>
+                    <p>যারা নতুন ভ্রমণ পরিকল্পনা করছেন বা দ্রুত সিদ্ধান্ত নিতে চান, তাদের জন্য এই ওয়েবসাইটটি সময় বাঁচায়। সহজ নেভিগেশন, পরিষ্কার তথ্য, এবং আকর্ষণীয় ডিজাইন ভ্রমণকে আরও আনন্দদায়ক করে তোলে।</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h3>What You Can Explore</h3>
+                    <p>Cox’s Bazar, Sajek, Sundarbans, Sylhet, Rangamati, Bandarban, Saint Martin এবং আরও অনেক দর্শনীয় স্থান সম্পর্কে বিস্তারিত জানতে পারবেন। পাশাপাশি হোটেল, রেস্টুরেন্ট, ট্রিপ প্ল্যানিং, গ্যালারি এবং পর্যটন-ভিত্তিক টিপসও পাবেন।</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h3>Our Mission</h3>
+                    <p>বাংলাদেশের প্রাকৃতিক সৌন্দর্য, ঐতিহ্য, সংস্কৃতি এবং পর্যটন সম্ভাবনাকে সবার কাছে তুলে ধরা আমাদের লক্ষ্য। আমরা চাই আরও বেশি মানুষ দেশের ভেতরে ভ্রমণ করুক এবং বাংলাদেশকে নতুনভাবে আবিষ্কার করুক।</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h3>Welcome Message</h3>
+                    <p>আপনার ভ্রমণকে সহজ, সুন্দর এবং স্মরণীয় করতে আমরা পাশে আছি। আশা করি এই গাইডটি আপনাকে বাংলাদেশ ঘুরে দেখার জন্য অনুপ্রাণিত করবে এবং প্রতিটি যাত্রাকে আরও বিশেষ করে তুলবে।</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact-preview">
+    <div class="container">
+        <h2 class="section-title">📞 Contact Us</h2>
+        <div class="contact-grid">
+            <div class="contact-card"><i class="fas fa-map-marker-alt"></i><h3>Address</h3><p>Rajshahi, Bangladesh</p></div>
+            <div class="contact-card"><i class="fas fa-phone"></i><h3>Phone</h3><p>+880 1905388070</p></div>
+            <div class="contact-card"><i class="fas fa-envelope"></i><h3>Email</h3><p>mahad66.ms@gmail.com</p></div>
+        </div>
+    </div>
+</section>
+
+<div id="searchModal" class="search-modal">
+    <div class="search-modal-content">
+        <span class="close-search">&times;</span>
+        <h2>Search Destination</h2>
+        <input type="text" placeholder="Type destination name...">
+        <button>Search</button>
+    </div>
+</div>
+
+<div id="pageLoader" class="page-loader">
+    <div class="loader-circle"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
